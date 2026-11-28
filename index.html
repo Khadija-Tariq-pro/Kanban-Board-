@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <nav>
+            <div class="left">
+                <img src="/Images/logo1.png" alt="Kanban-board">
+            </div>
+            <div class="right">
+                <button id="toggle-modal">Add a new task</button>
+            </div>
+        </nav>
+        <section class="board">
+            <div class="task-column" id="t1">
+                <div class="heading" id="col1">
+                <div class="to-do">
+                    <div class="left"><h3>To-do</h3></div>
+                    <div class="right">0</div>
+                </div>
+                </div>
+            </div>
+            <div class="task-column" id="t2">
+                <div class="heading" id="col2">
+                <div class="in-progress">
+                    <div class="left"><h3>In-progress</h3></div>
+                    <div class="right">0</div> 
+                </div>
+                </div>
+            </div>
+            <div class="task-column" id="t3">
+                <div class="heading" id="col3">
+                <div class="completed">
+                <div class="left"><h3>Completed</h3></div>
+                <div class="right">0</div>
+                </div>
+                </div>
+            </div>
+        </section>
+    </main>
+        <div class="modal add-new-task">
+            <div class="bg"></div>
+                <div class="center">
+            <input id="title" type="text" placeholder="Task Title">
+            <textarea id="text" placeholder="Task description"></textarea>
+            <button id="btn">Add task</button>
+            </div>
+        </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
